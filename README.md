@@ -1,4 +1,4 @@
-# rabid.static
+# CloverC-137
 <img width="736" height="1019" alt="gothcrowrick" src="https://github.com/user-attachments/assets/02427ddb-7b3b-4ea2-b939-0a77a7cf9ec6" />
 
 # Check my strawpage for actual info abt me.
